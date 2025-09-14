@@ -1,0 +1,19 @@
+# Manipulação de dados
+pandas
+numpy
+
+# Visualização
+matplotlib
+seaborn
+wordcloud
+
+# Machine Learning
+scikit-learn
+scipy
+
+# NLP (opcional - usado para Overview com BERT)
+transformers
+torch
+
+# Notebook
+jupyter
